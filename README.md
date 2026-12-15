@@ -12,20 +12,6 @@ This portfolio project follows industry best practices in data engineering: **Me
 
 ---
 
-## 📌 Table of Contents
-- [Data Architecture](#-data-architecture)
-- [Project Requirements](#-project-requirements)
-- [Tech Stack](#-tech-stack)
-- [Repository Structure](#-repository-structure)
-- [How to Run](#-how-to-run)
-- [Data Quality Checks](#-data-quality-checks)
-- [Challenges & Lessons Learned](#-challenges--lessons-learned)
-- [Documentation](#-documentation)
-- [Acknowledgements](#-acknowledgements)
-- [License](#-license)
-
----
-
 ## 🏛️ Data Architecture
 
 The warehouse follows the **Medallion Architecture** with three layers:
@@ -37,15 +23,6 @@ The warehouse follows the **Medallion Architecture** with three layers:
 | 🥉 **Bronze** | Store raw data exactly as received from source systems | Tables | Full load (truncate & insert) via `BULK INSERT` | None |
 | 🥈 **Silver** | Clean, standardize and normalize data | Tables | Full load (truncate & insert) via stored procedure | Cleansing, standardization, derived columns, data enrichment |
 | 🥇 **Gold** | Business-ready data for reporting and analytics | Views | No load (virtual layer) | Data integration, aggregation, business logic, star schema |
-
-### Data Flow
-![Data Flow](docs/data_flow.png)
-
-### Data Integration
-![Data Integration](docs/data_integration.png)
-
-### Data Model (Star Schema)
-![Data Model](docs/data_model.png)
 
 ---
 

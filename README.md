@@ -197,12 +197,6 @@ Running SQL Server **on macOS via Docker** brought a few problems that the origi
 
 ---
 
-## 🙏 Acknowledgements
-
-This project was built by following the **SQL Data Warehouse** course by **Baraa Khatib Salkini ([Data With Baraa](https://www.youtube.com/@DataWithBaraa))**. I adapted the setup to run on macOS with Docker and VS Code, and documented the issues I solved along the way.
-
----
-
 ## 🛡️ License
 
 This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
